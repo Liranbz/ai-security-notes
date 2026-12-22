@@ -1,6 +1,6 @@
-# 04 — כשהעוזר יכול לעשות יותר מדי
+# 04 — When an Assistant Can Do Too Much
 
-עוזר שמסכם הודעות לא בהכרח צריך הרשאה לשלוח אותן או למחוק אותן. היכולת של המודל להציע פעולה אינה סיבה לתת לו לבצע אותה אוטומטית.
+An assistant that summarizes messages does not necessarily need permission to send or delete them. A model's ability to propose an action is not a reason to let it execute that action automatically.
 
 ```mermaid
 flowchart LR
@@ -10,12 +10,12 @@ flowchart LR
     H --> E[Scoped execution]
 ```
 
-## תרחיש לתרגול
+## Practice scenario
 
-עוזר מכין טיוטת תשובה להודעה סינתטית. הגדירו כלי ששומר טיוטה בלבד. אם מוסיפים שליחה בהמשך, הציגו למשתמש את הנמען והתוכן המדויקים לאישור, וקשרו את האישור לפעולה הזאת בלבד.
+An assistant prepares a draft reply to a synthetic message. Define a tool that only saves drafts. If sending is added later, show the user the exact recipient and content for approval, and bind the approval to that specific action.
 
-בקרות לדוגמה: הרשאות מינימליות, רשימת פעולות מותרות, מגבלות כמות וקצב, בדיקות הרשאה בכל קריאה ותיעוד ללא תוכן רגיש. אישור משתמש הוא שכבה נוספת; הוא אינו מחליף בדיקות הרשאה.
+Example controls include least privilege, an allowlist of actions, volume and rate limits, authorization checks on every call, and logging that excludes sensitive content. User approval is an additional layer; it does not replace authorization checks.
 
-תרגיל: בנו טבלה עם שלוש פעולות — קריאה, יצירת טיוטה, שליחה — והגדירו לכל אחת הרשאה, צורך באישור ותיעוד רצוי.
+**Exercise:** Build a table with three actions — read, create draft, and send — and define the permission, approval requirement, and appropriate logging for each.
 
-[מקור: OWASP LLM06:2025](https://genai.owasp.org/llmrisk/llm06-excessive-agency/)
+[Source: OWASP LLM06:2025](https://genai.owasp.org/llmrisk/llm06-excessive-agency/)

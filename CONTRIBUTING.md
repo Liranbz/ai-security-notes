@@ -1,7 +1,7 @@
-# תרומה למאגר
+# Contributing
 
-מוזמנים לפתוח Issue עם שאלה, תיקון או רעיון לפרק, או להציע Pull Request קטן וממוקד.
+You are welcome to open an issue with a question, correction, or chapter idea, or submit a small, focused pull request.
 
-כתבו בעברית ברורה, ציינו מקורות וגרסאות והסבירו את מגבלות הדוגמה. השתמשו רק בדוגמאות סינתטיות או בנתונים שמותר לפרסם, עם ייחוס ורישיון מתאימים. לפני העלאת מחברת, נקו פלטים ובדקו שאין בהם מידע אישי, נתיבים מקומיים או סודות.
+Write in clear English, cite sources and versions, and explain the limitations of your example. Use only synthetic examples or data that you are authorized to publish, with appropriate attribution and licensing. Before submitting a notebook, clear its outputs and check that it contains no personal information, local file paths, or secrets.
 
-אין להעלות מידע מארגונים, מפתחות API או תוצאות בדיקה על מערכות ללא הרשאה. אם נתקלתם במידע רגיש, אל תעתיקו אותו ל־Issue ציבורי.
+Do not upload organizational information, API keys, or results from unauthorized testing of systems. If you encounter sensitive information, do not copy it into a public issue.

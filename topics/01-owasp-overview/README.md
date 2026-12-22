@@ -1,6 +1,6 @@
-# 01 — מפת סיכוני OWASP
+# 01 — OWASP Risk Map
 
-מודל הוא רק רכיב אחד. הסיכון יכול להתחיל בנתונים, לעבור דרך התשובה ולהסתיים בפעולה של כלי.
+A model is only one component of an AI system. A security risk can originate in the data, propagate through the model's response, and ultimately affect an action performed by a tool.
 
 ```mermaid
 flowchart LR
@@ -12,9 +12,9 @@ flowchart LR
     T --> H[Approval for sensitive actions]
 ```
 
-## עשרת הסיכונים — מהדורת 2025
+## The ten risks — 2025 edition
 
-| מזהה | שם רשמי |
+| Identifier | Official name |
 | --- | --- |
 | LLM01 | Prompt Injection |
 | LLM02 | Sensitive Information Disclosure |
@@ -27,8 +27,8 @@ flowchart LR
 | LLM09 | Misinformation |
 | LLM10 | Unbounded Consumption |
 
-תרגיל: קחו עוזר שמסכם מסמכים ומכין טיוטות. סמנו מהיכן מגיע כל קלט, מי יכול לשנות אותו ואיזו פעולה יכולה להיגרם בעקבותיו. בחרו שני סיכונים רלוונטיים והציעו בקרה לכל אחד.
+**Exercise:** Consider an assistant that summarizes documents and prepares drafts. Map where each input comes from, who can modify it, and which action could result from it. Choose two relevant risks and propose a control for each.
 
-המספור הוא מזהה במסגרת, ולא דירוג כמותי של הסיכון אצלכם.
+The identifiers refer to the framework; they are not a quantitative ranking of risk in your application.
 
-[מקור: OWASP, מהדורת 2025](https://genai.owasp.org/llm-top-10/)
+[Source: OWASP, 2025 edition](https://genai.owasp.org/llm-top-10/)

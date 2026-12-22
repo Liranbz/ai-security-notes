@@ -1,23 +1,23 @@
-# AI Security Notes | לומדים אבטחת AI בעברית
+# AI Security Notes | A Practical Guide to AI Security
 
-סדרת למידה קצרה שמחברת בין אבטחת AI, מסגרת OWASP ו־Data Science. כל פרק מתחיל ברעיון פשוט, ממשיך בדוגמה ובוויזואליזציה, ומסתיים במשהו שאפשר לנסות לבד.
+A concise learning series connecting AI security, the OWASP framework, and data science. Each chapter introduces a concept, illustrates it with an example and a visualization, and ends with a hands-on exercise.
 
-המאגר מלווה סדרת תוכן ללינקדאין. אין צורך במפתח API או בשירות בתשלום.
+This repository accompanies a LinkedIn learning series. No API key or paid service is required.
 
-## מסלול הלמידה
+## Learning roadmap
 
-| פרק | מה לומדים | התנסות |
+| Chapter | What you will learn | Hands-on exercise |
 | --- | --- | --- |
-| [01 — מפת OWASP](topics/01-owasp-overview/README.md) | איפה נמצאים הסיכונים ביישום AI? | מיפוי זרימת מידע |
-| [02 — Prompt Injection](topics/02-prompt-injection/README.md) | כשמידע חיצוני מנסה להפוך להוראה | ניתוח תרחיש סינתטי |
-| [03 — זיהוי בעזרת ML](topics/03-ml-detection/README.md) | איך מודדים גלאי, ומה המחיר של טעויות? | מחברת עם נתונים סינתטיים וגרף |
-| [04 — Excessive Agency](topics/04-excessive-agency/README.md) | מה קורה כשמחברים מודל ליותר מדי כוח? | תכנון הרשאות ואישורים |
+| [01 — OWASP Risk Map](topics/01-owasp-overview/README.md) | Where do risks arise in an AI application? | Map information flows |
+| [02 — Prompt Injection](topics/02-prompt-injection/README.md) | When external data attempts to become an instruction | Analyze a synthetic scenario |
+| [03 — ML-Based Detection](topics/03-ml-detection/README.md) | How do we evaluate a detector, and what is the cost of errors? | Notebook with synthetic data and a chart |
+| [04 — Excessive Agency](topics/04-excessive-agency/README.md) | What happens when a model is granted too much authority? | Design permissions and approval gates |
 
-## מתחילים לשחק
+## Get started
 
-[פתיחת המחברת ב־Google Colab](https://colab.research.google.com/github/Liranbz/ai-security-notes/blob/main/topics/03-ml-detection/starter.ipynb)
+[Open the notebook in Google Colab](https://colab.research.google.com/github/Liranbz/ai-security-notes/blob/main/topics/03-ml-detection/starter.ipynb)
 
-או מקומית, עם Python 3.10 ומעלה:
+Or run it locally with Python 3.10 or later:
 
 ```bash
 git clone https://github.com/Liranbz/ai-security-notes.git
@@ -28,19 +28,21 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-ב־Windows מפעילים את הסביבה באמצעות `.venv\Scripts\activate`.
-פתחו את `topics/03-ml-detection/starter.ipynb` והריצו את התאים לפי הסדר.
+On Windows, activate the virtual environment with `.venv\Scripts\activate`.
+Open `topics/03-ml-detection/starter.ipynb` and run the cells in order.
 
-## איך בנוי כל פרק?
+## Chapter structure
 
-רעיון אחד → דוגמה → תרשים → התנסות → מגבלות ושאלת המשך. הפרקים הם נקודת פתיחה ללמידה ולהרחבה, ולא מערכת הגנה מוכנה לייצור.
+One concept → example → diagram → hands-on exercise → limitations and a follow-up question.
 
-## מקורות וגרסאות
+The chapters provide a starting point for learning and further exploration, not a production-ready security solution.
 
-המיפוי מבוסס על [OWASP Top 10 for LLM Applications — מהדורת 2025](https://genai.owasp.org/llm-top-10/), שנבדקה ב־8 בנובמבר 2026. זהו מאגר לימוד עצמאי, ללא שיוך רשמי ל־OWASP. ההסברים והתרשימים כאן מקוריים; המקורות החיצוניים כפופים לרישיונות שלהם.
+## Sources and versions
 
-## שימוש ותרומה
+The risk mapping follows the [OWASP Top 10 for LLM Applications — 2025 edition](https://genai.owasp.org/llm-top-10/), reviewed on November 8, 2026. This is an independent learning repository and is not officially affiliated with OWASP. The explanations and diagrams are original; external sources are subject to their respective licenses.
 
-כל הדוגמאות סינתטיות ורצות מקומית ללא קריאות למודל, רשת או כלים חיצוניים. אין להעלות מפתחות, שיחות אמיתיות, נתוני לקוחות או מידע ארגוני. הנחיות לתרומה נמצאות ב־[CONTRIBUTING.md](CONTRIBUTING.md).
+## Usage and contributions
 
-קוד, טקסטים מקוריים ונתונים סינתטיים במאגר מופצים ברישיון [MIT](LICENSE).
+All examples are synthetic and run locally without model calls, network access, or external tools during execution. Do not upload API keys, real conversations, customer data, or organizational information. See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+
+Code, original text, and synthetic data in this repository are distributed under the [MIT License](LICENSE).

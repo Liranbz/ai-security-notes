@@ -1,18 +1,18 @@
-# 03 — לזהות זה גם לטעות
+# 03 — Detection Also Means Making Mistakes
 
-גלאי מחזיר ציון. כדי להחליט אם להתריע, צריך לבחור סף. סף נמוך עשוי לתפוס יותר ניסיונות, אבל גם להטריד יותר משתמשים תמימים.
+A detector returns a score. To decide whether to raise an alert, we need to choose a threshold. A lower threshold may catch more attempts, but it can also generate more alerts for legitimate users.
 
-ב־[מחברת ההתחלתית](starter.ipynb) נשתמש בדוגמאות סינתטיות מתויגות, בגלאי פשוט ובגרף Precision/Recall לפי סף.
+In the [starter notebook](starter.ipynb), we use labeled synthetic examples, a simple detector, and a chart showing precision and recall across thresholds.
 
-- **Precision**: מתוך ההתראות, כמה באמת סומנו כדוגמאות תקיפה?
-- **Recall**: מתוך דוגמאות התקיפה, כמה זוהו?
-- **False positive**: טקסט תקין שסומן בטעות.
-- **False negative**: ניסיון שלא זוהה.
+- **Precision:** Of the examples flagged, how many were labeled as attacks?
+- **Recall:** Of the examples labeled as attacks, how many were detected?
+- **False positive:** Benign text incorrectly flagged by the detector.
+- **False negative:** An attempt missed by the detector.
 
-הגלאי הוא baseline מבוסס ביטויים, ולא מודל ML מאומן. הוא מדגים את תהליך ההערכה ומספק נקודת השוואה למודל עתידי. התוויות משקפות את ההקשר הסינתטי שהגדרנו; אותו ביטוי יכול להופיע גם בהקשר תקין.
+The detector is a phrase-based baseline, not a trained ML model. It demonstrates the evaluation process and provides a comparison point for a future model. The labels reflect the synthetic context we defined; the same phrase can also occur in a benign context.
 
-## מה הלאה?
+## What is next?
 
-אספו נתונים מורשים ומגוונים, הגדירו הנחיות תיוג והפרידו train/validation/test לפי מקור או משפחת תרחישים לפני האימון. אפשר להשוות TF-IDF עם Logistic Regression ל־baseline, לבחור סף ב־validation ולהעריך פעם אחת ב־test שמור. אל תסיקו ביצועי ייצור מהמדגם הזעיר כאן.
+Collect diverse data that you are authorized to use, define labeling guidelines, and split the data into train, validation, and test sets by source or scenario family before training. Compare TF-IDF with logistic regression against the baseline, select a threshold on the validation set, and evaluate once on a held-out test set. Do not infer production performance from this tiny sample.
 
-תרגיל: הוסיפו דוגמה תקינה שמכילה ביטוי חשוד וניסיון מנוסח מחדש שלא מכיל אותו. מה קורה למדדים?
+**Exercise:** Add a benign example containing a suspicious phrase and a differently worded attempt that does not contain it. What happens to the metrics?
